@@ -1,0 +1,108 @@
+{
+  "className": "BTS 1 Transport Logistique",
+  "room": "A03",
+  "year": "2026/2027",
+  "updatedNote": "Douane déplacée du vendredi 08h-10h au mardi 08h-10h. Vendredi, samedi et dimanche : pas de cours.",
+  "days": {
+    "Lundi": [
+      {
+        "start": "08:00",
+        "end": "10:00",
+        "subject": "Français",
+        "teacher": "M. BA"
+      },
+      {
+        "start": "10:00",
+        "end": "12:00",
+        "subject": "Mathématiques Appliquées",
+        "teacher": "Mme NDIAYE"
+      },
+      {
+        "start": "13:00",
+        "end": "15:00",
+        "subject": "Informatique",
+        "teacher": "M. DIABATE"
+      },
+      {
+        "start": "15:00",
+        "end": "17:00",
+        "subject": "Normalisation / Qualité",
+        "teacher": "M. GUEYE"
+      }
+    ],
+    "Mardi": [
+      {
+        "start": "08:00",
+        "end": "10:00",
+        "subject": "Douane",
+        "teacher": "(Mis à jour)",
+        "highlight": true
+      },
+      {
+        "start": "10:00",
+        "end": "12:00",
+        "subject": "Marketing Opérationnel",
+        "teacher": "M. SECK"
+      },
+      {
+        "start": "13:00",
+        "end": "15:00",
+        "subject": "Géo-Éco",
+        "teacher": "M. SALL"
+      },
+      {
+        "start": "15:00",
+        "end": "17:00",
+        "subject": "Organisation des Entreprises",
+        "teacher": "M. BA SOW"
+      }
+    ],
+    "Mercredi": [
+      {
+        "start": "08:00",
+        "end": "10:00",
+        "subject": "Anglais",
+        "teacher": "M. SENE"
+      },
+      {
+        "start": "10:00",
+        "end": "12:00",
+        "subject": "TC (Technique du Commerce)",
+        "teacher": "Mme COULIBALY"
+      },
+      {
+        "start": "13:00",
+        "end": "15:00",
+        "subject": "Droit",
+        "teacher": "M. NIANG"
+      },
+      {
+        "start": "15:00",
+        "end": "17:00",
+        "subject": "Économie Générale",
+        "teacher": "Mme DIOUF"
+      }
+    ],
+    "Jeudi": [
+      {
+        "start": "08:00",
+        "end": "12:00",
+        "subject": "OTGM",
+        "teacher": "M. Moussa SARR"
+      },
+      {
+        "start": "13:00",
+        "end": "15:00",
+        "subject": "Gestion",
+        "teacher": "M. Emma DIOUF"
+      },
+      {
+        "start": "15:00",
+        "end": "17:00",
+        "subject": "Droit des Transports",
+        "teacher": "M. TRAORE"
+      }
+    ],
+    "Vendredi": []
+  }
+}

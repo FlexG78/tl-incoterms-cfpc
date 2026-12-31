@@ -1,0 +1,36 @@
+{
+  "name": "TL Incoterms · CFPC Delafosse",
+  "short_name": "TL Incoterms",
+  "description": "Application de révision des Incoterms® 2020, formules OTGM, calculatrice et emploi du temps officiel BTS 1 Transport Logistique (Salle A03, 2026/2027).",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#00007B",
+  "theme_color": "#0B1D45",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "./assets/cfpc-logo-192.png?v=4",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/cfpc-logo-192.png?v=4",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./assets/cfpc-logo.png?v=4",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/cfpc-logo.png?v=4",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
